@@ -1,0 +1,10 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Snapshots saved from the app
+snapshot_*.png
+
+# macOS
+.DS_Store
